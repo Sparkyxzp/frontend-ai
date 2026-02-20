@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>เข้าสู่ระบบ - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container">
+        <h2>เข้าสู่ระบบ</h2>
+        <form id="loginForm">
+            <div class="form-control">
+                <label for="login-username">ชื่อผู้ใช้งาน</label>
+                <input type="text" id="login-username" placeholder="กรอกชื่อผู้ใช้งาน" required>
+            </div>
+            <div class="form-control">
+                <label for="login-password">รหัสผ่าน</label>
+                <input type="password" id="login-password" placeholder="กรอกรหัสผ่าน" required>
+            </div>
+            <div id="errorBox" class="error-text"></div>
+            <div class="form-actions">
+                <button type="submit" class="btn-submit">เข้าสู่ระบบ</button>
+                <p class="switch-text">ยังไม่มีบัญชี? <a href="register.html">สมัครที่นี่</a></p>
+            </div>
+        </form>
+    </div>
+
+    <div id="statusModal" class="modal">
+        <div class="modal-content">
+            <div id="modalIcon" class="icon-status"></div>
+            <h3 id="modalTitle"></h3>
+            <p id="modalMessage"></p>
+            <button onclick="closeModal()" class="btn-close">ตกลง</button>
+        </div>
+    </div>
+
+    <script src="login-script.js"></script>
+</body>
+</html>

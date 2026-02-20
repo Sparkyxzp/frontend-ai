@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก - Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="register-container">
+        <h2>สร้างบัญชีใหม่</h2>
+        <form id="registrationForm">
+            <div class="form-control">
+                <label for="username">ชื่อผู้ใช้งาน (Username)</label>
+                <input type="text" id="username" placeholder="ระบุชื่อผู้ใช้งาน" required>
+            </div>
+
+            <div class="form-control">
+                <label for="password">รหัสผ่าน (Password)</label>
+                <input type="password" id="password" placeholder="อย่างน้อย 7 ตัวอักษร" required>
+            </div>
+
+            <div class="form-control">
+                <label for="confirm_password">ยืนยันรหัสผ่าน (Confirm Password)</label>
+                <input type="password" id="confirm_password" placeholder="ระบุรหัสผ่านอีกครั้ง" required>
+            </div>
+
+            <div id="errorBox" class="error-text"></div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-submit">สมัครสมาชิก</button>
+                <button type="button" class="btn-secondary" onclick="goToLogin()">
+                    มีบัญชีอยู่แล้ว? เข้าสู่ระบบ
+                </button>
+            </div>
+        </form>
+    </div>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="icon-success">✔️</div>
+            <h3>สร้างบัญชีสำเร็จ!</h3>
+            <p>ยินดีด้วย คุณได้เป็นสมาชิกเรียบร้อยแล้ว</p>
+            <button onclick="goToLogin()" class="btn-close">ไปหน้าเข้าสู่ระบบ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
